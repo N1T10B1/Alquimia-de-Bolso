@@ -3,7 +3,7 @@
 Como usar:
 
 1. No Chrome, entre no itch.io já logado na sua conta e abra a extensão do Claude.
-2. Anexe na conversa da extensão 15 imagens: as 3 da pasta `itch/provisorio/` (`capa-630x500.png`, `banner-960x300.png`, `fundo-1920x1080.jpg`), 5 da pasta `itch/caderno/` (`carta-pt.jpg`, `tira-pt.jpg`, `fregueses-pt.jpg`, `titulo-jogar-pt.png`, `carta-en.jpg`), a `fig-divisoria.png` da pasta `itch/figurinhas/` e os 7 arquivos da pasta `itch/capturas/` (`captura-1.jpg` a `captura-6.jpg` e `mistura.gif`). Se a extensão não aceitar tantas de uma vez, mande em duas mensagens antes do prompt.
+2. Anexe na conversa da extensão 16 imagens: as 3 da pasta `itch/provisorio/` (`capa-630x500.png`, `banner-960x300.png`, `fundo-1920x1080.jpg`), 5 da pasta `itch/caderno/` (`carta-pt.jpg`, `tira-pt.jpg`, `fregueses-pt.jpg`, `titulo-jogar-pt.png`, `carta-en.jpg`), a `fig-divisoria.png` da pasta `itch/figurinhas/` e os 7 arquivos da pasta `itch/capturas/` (`captura-1.jpg` a `captura-6.jpg` e `mistura.gif`). Se a extensão não aceitar tantas de uma vez, mande em duas mensagens antes do prompt.
 3. Deixe numa pasta fácil do PC (ex.: Downloads) os arquivos do jogo, baixados de https://github.com/N1T10B1/Alquimia-de-Bolso/releases/tag/demo-v1.28: `alquimia-de-bolso-web.zip`, `alquimia-de-bolso-windows.zip` e `alquimia-de-bolso-android.apk`. A extensão não consegue escolher esses arquivos sozinha: quando chegar a hora, ela vai pedir para você clicar em "Upload files" e escolher.
 4. Copie tudo o que está dentro do bloco abaixo e cole na extensão.
 
