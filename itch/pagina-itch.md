@@ -111,9 +111,11 @@ Alquimia de Bolso
 
 Ninguém pede a poção pelo nome. O gato paga em peixe. | Nobody asks for a potion by name. The cat pays in fish.
 
-Primeira linha da descrição: "Sua mestra sabia todas as receitas de cabeça. O caderno que ela deixou está em branco." (em inglês: "Your master knew every recipe by heart. The book she left you is blank.")
+Abertura da descrição (v2): a carta da Mestra Benvinda em imagem (`caderno/carta-pt.jpg`), que começa com "Quarenta anos atrás deste balcão e nunca anotei uma receita... o caderno que deixei está em branco."
 
 ### Descrição (Details)
+
+**Versão atual (v2, "o caderno da botica"): `itch/descricao.html`, com as peças em imagem de `itch/caderno/`.** Ela troca listas e títulos iguais por peças desenhadas (carta, quadrinhos, fichas dos fregueses, livro-caixa) e prosa curta, para a página não parecer um modelo pronto. O texto abaixo é a versão 1, guardada também em `itch/descricao-v1-lista.html`.
 
 > Cole a partir daqui.
 
